@@ -1,0 +1,6 @@
+{
+  "name": "স্মৃতির ঠিকানা",
+  "description": "একটি সুন্দর ও আবেগঘন স্মৃতির ঠিকানা এবং স্মৃতিচারণ ওয়েবসাইট, যা কোনো প্রিয়জনের স্মরণে উৎসর্গীকৃত।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
